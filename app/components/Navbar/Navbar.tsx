@@ -82,7 +82,7 @@ const Navbar = () => {
         <div className="hidden lg:block">
           <button
             onClick={() => scrollToSection("download")}
-            className="bg-[#F97316] text-white px-5 py-2 rounded-full flex items-center gap-2"
+            className="bg-[#F97316] text-white px-5 py-2 rounded-full flex items-center gap-2 cursor-pointer"
           >
             <Download size={18} strokeWidth={2.4} />
             Download App
