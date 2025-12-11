@@ -57,6 +57,7 @@ export default function Hero() {
                   px-6 md:px-8 lg:px-4 xl:px-8 py-4 
                   rounded-full flex items-center justify-center gap-3 shadow-lg 
                   text-base lg:text-[14px]
+                  cursor-pointer
               ">
                 <Download size={20} />
                 Download on Google Play
@@ -66,7 +67,7 @@ export default function Hero() {
                   border-2 border-[#5B00A6] text-[#5B00A6] hover:bg-[#F3E8FF] 
                   px-6 md:px-8 lg:px-6 xl:px-8 py-4 
                   rounded-full flex items-center justify-center gap-2 font-semibold 
-                  text-base lg:text-[14px]
+                  text-base lg:text-[14px] cursor-pointer
               ">
                 Browse Notes <ArrowRight size={20} />
               </a>
@@ -79,10 +80,8 @@ export default function Hero() {
             </div>
           </div>
 
-          {/* RIGHT SECTION (PHONES) */}
           <div className="relative flex justify-center order-1 lg:order-2">
 
-            {/* 5. CIRCLES: Ensured they hide on small mobile and scaled their position for lg/xl */}
             <Image
               src={circleLeft}
               alt="circle-left"
